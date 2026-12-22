@@ -1,0 +1,12 @@
+{
+  "name": "empty-mug-3pm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One 160-character text from an empty mug at 3 PM for make.fun's judged-artifact bounty",
+  "license": "MIT",
+  "scripts": {
+    "start": "node main.ts",
+    "bundle-entry": "node main.ts"
+  }
+}
